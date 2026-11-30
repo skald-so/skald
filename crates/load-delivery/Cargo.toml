@@ -16,7 +16,7 @@ skald-crypto = { path = "../crypto" }
 skald-github-stand-in = { path = "../github-stand-in" }
 skald-proto = { path = "../proto" }
 tokio = { version = "1.54", features = ["macros", "net", "rt", "sync", "time"] }
-tokio-tungstenite = { version = "0.29", default-features = false, features = ["connect"] }
+tokio-tungstenite = { version = "0.30", default-features = false, features = ["connect"] }
 ureq = { version = "3.5", default-features = false }
 url = "2.5"
 
