@@ -6,7 +6,7 @@
 # /var/lib/skald/attachments, which a volume mounted there keeps, unless a bucket replaces it.
 # script/image-test tests the image; .github/workflows/edge.yml publishes it.
 
-FROM rust:1.100.0-slim-trixie@sha256:3b199fd6db7d709274df56565b8f4003f9e30d7bfcff9d53148c86053b7855e2 AS chef
+FROM rust:1.100.0-slim-trixie@sha256:24516ae4487ab804e3db145c93f7240e58e225587ab9b7c62ea31a218727bf67 AS chef
 # The cache keeps downloaded crates between builds.
 RUN --mount=type=cache,target=/usr/local/cargo/registry,sharing=locked \
     cargo install cargo-chef --version 0.1.78 --locked
