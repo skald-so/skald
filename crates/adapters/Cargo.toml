@@ -24,7 +24,7 @@ libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
 # The job object that holds an executor's agent and every process it starts.
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Win32_Foundation",
   "Win32_Security",
   "Win32_System_JobObjects",
