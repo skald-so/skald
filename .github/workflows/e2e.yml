@@ -188,7 +188,7 @@ jobs:
       - name: Install pinned Codex
         shell: bash
         run: |
-          npm install --prefix "$RUNNER_TEMP/skald-codex" --no-audit --no-fund --ignore-scripts @openai/codex@0.162.1
+          npm install --prefix "$RUNNER_TEMP/skald-codex" --no-audit --no-fund --ignore-scripts @openai/codex@0.174.0
           # Give the PTY and child processes the native binary, including codex.exe on Windows.
           node --input-type=module <<'JS'
           import { execFileSync } from 'node:child_process';
