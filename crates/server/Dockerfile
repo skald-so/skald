@@ -6,7 +6,7 @@
 # /var/lib/skald/attachments, which a volume mounted there keeps, unless a bucket replaces it.
 # script/image-test tests the image; .github/workflows/edge.yml publishes it.
 
-FROM rust:1.100.0-slim-trixie@sha256:3b199fd6db7d709274df56565b8f4003f9e30d7bfcff9d53148c86053b7855e2 AS chef
+FROM rust:1.100.1-slim-trixie@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578 AS chef
 # The cache keeps downloaded crates between builds.
 RUN --mount=type=cache,target=/usr/local/cargo/registry,sharing=locked \
     cargo install cargo-chef --version 0.1.78 --locked
@@ -41,7 +41,7 @@ ARG REVISION
 RUN test -n "$REVISION" || { echo "set the commit: --build-arg REVISION=<sha>" >&2; exit 1; }
 
 # glibc and libgcc only: the binary links nothing else.
-FROM gcr.io/distroless/cc-debian13:nonroot@sha256:29ee70762214fe8190cea04ef1c0a84a8365879e047ce8f911ae5a5ab2355fa2
+FROM gcr.io/distroless/cc-debian13:nonroot@sha256:46bae1955087b0be4992274c775bbc94896c664fad4a45c0ab0cbbb6d4cf47ea
 ARG REVISION
 LABEL org.opencontainers.image.title=skald-server \
       org.opencontainers.image.source=https://github.com/skald-so/skald \

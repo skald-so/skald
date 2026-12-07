@@ -12,7 +12,7 @@ FROM ghcr.io/jqlang/jq:1.8.2@sha256:b9c68867e5766576263a222e91db3de422d802069c7a
 FROM caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 AS caddy
 
 # The person's browser: Debian's Chrome Headless Shell and Node.js, for script/lib/self-host/person.mjs.
-FROM node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS browser
+FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS browser
 RUN apt-get update && \
     apt-get install --yes --no-install-recommends chromium-headless-shell && \
     rm -rf /var/lib/apt/lists/*
