@@ -4,7 +4,7 @@
 # script/self-host-test runs $s3_image as the bucket's stand-in.
 
 # Renovate updates it by this line's form: renovate.json.
-s3_image=versity/versitygw:v1.11.0@sha256:8319a530d08d537426e2f855bae5280709795dc73a3f0c347973ef915d6343c5
+s3_image=versity/versitygw:v1.12.0@sha256:6c597c8e9f7aa4ea25ebc1c414349949d1b385a08eac84705e1ec2a876bb8158
 # Not S3's default region: a client that ignores the region setting is refused.
 s3_region=eu-central-2
 s3_access_key_id=skald-test-access-key
