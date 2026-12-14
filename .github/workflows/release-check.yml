@@ -58,14 +58,14 @@ jobs:
         with:
           persist-credentials: false
       # Node.js 26: the npm package needs 22.11 or later.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
           package-manager-cache: false
       - if: matrix.steps == 'all'
-        uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
+        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
-          tool: cosign@3.1.4
+          tool: cosign@3.1.6
       - name: Check the release
         env:
           GH_TOKEN: ${{ github.token }}
