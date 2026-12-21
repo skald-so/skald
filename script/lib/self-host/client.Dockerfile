@@ -3,7 +3,7 @@
 # machine's glibc, also when the tests run on a Mac.
 # Build from the repository root, its .dockerignore the server image's:
 #   docker build --file script/lib/self-host/client.Dockerfile --output <dir> .
-FROM rust:1.100.0-slim-trixie@sha256:3b199fd6db7d709274df56565b8f4003f9e30d7bfcff9d53148c86053b7855e2 AS build
+FROM rust:1.100.1-slim-trixie@sha256:bdf548b9314415469f081d13981d641e7720fb716ca288af2006993cdf8fd819 AS build
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
 COPY api/openapi.json api/

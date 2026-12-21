@@ -12,12 +12,12 @@ FROM ghcr.io/jqlang/jq:1.8.2@sha256:b9c68867e5766576263a222e91db3de422d802069c7a
 FROM caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 AS caddy
 
 # The person's browser: Debian's Chrome Headless Shell and Node.js, for script/lib/self-host/person.mjs.
-FROM node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS browser
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS browser
 RUN apt-get update && \
     apt-get install --yes --no-install-recommends chromium-headless-shell && \
     rm -rf /var/lib/apt/lists/*
 
-FROM debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS machine
+FROM debian:13.8-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS machine
 RUN apt-get update && \
     apt-get install --yes --no-install-recommends ca-certificates curl gnupg iptables procps && \
     install -m 0755 -d /etc/apt/keyrings && \
