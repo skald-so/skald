@@ -56,7 +56,7 @@ gethostname = "1"
 # The local page's secret.
 getrandom = "0.4"
 # Parses an RFC 3339 expiry; no time zone database.
-jiff = { version = "0.2", default-features = false, features = ["std"] }
+jiff = { version = "1.0", default-features = false, features = ["std"] }
 keyring-core = "1"
 rmcp = { version = "3.11", default-features = false, features = ["server", "transport-io"] }
 rusqlite = { version = "0.43", default-features = false, features = ["bundled"] }
